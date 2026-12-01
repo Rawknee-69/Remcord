@@ -29,7 +29,7 @@ notify = "8"
 http = "1.5"
 # Backup export only (D4-1): deterministic ZIP creation for `backup.save`.
 # Deflate only — no bzip2/lzma/zstd/ppmd backends, no external utilities.
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
 # Windows WebView2 COM interop for response header interception (CSP modification)
 webview2-com = "0.39"
 # Direct loader API for Evergreen Runtime presence detection
