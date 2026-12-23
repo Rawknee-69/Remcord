@@ -39,15 +39,15 @@ importers:
         specifier: ^2.8.1
         version: 2.8.1
       ws:
-        specifier: ^8.21.1
-        version: 8.21.1
+        specifier: ^8.23.0
+        version: 8.23.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.5.15
         version: 2.5.15
       '@rolldown-plugin/solid':
         specifier: ^0.1.0
-        version: 0.1.0(csstype@3.2.3)(rolldown@1.2.13)(seroval@1.6.12)(solid-js@1.9.19)
+        version: 0.1.0(csstype@3.2.3)(rolldown@1.2.13)(seroval@1.6.12)(solid-js@1.9.20)
       '@rollup/plugin-esm-shim':
         specifier: ^0.1.8
         version: 0.1.8
@@ -68,7 +68,7 @@ importers:
         version: 1.5.1
       '@uwu/shelter-ui':
         specifier: ^0.0.6
-        version: 0.0.6(solid-js@1.9.19)
+        version: 0.0.6(solid-js@1.9.20)
       '@xmldom/xmldom':
         specifier: ^0.9.12
         version: 0.9.12
@@ -77,7 +77,7 @@ importers:
         version: 26.15.3(dmg-builder@26.15.3)(electron-builder-squirrel-windows@26.15.3)
       babel-preset-solid:
         specifier: ^1.9.16
-        version: 1.9.19(@babel/core@8.0.1)(solid-js@1.9.19)
+        version: 1.9.19(@babel/core@8.0.1)(solid-js@1.9.20)
       electron:
         specifier: 44.9.1
         version: 44.9.1
@@ -86,7 +86,7 @@ importers:
         version: 26.15.7(electron-builder-squirrel-windows@26.15.3)
       lucide-solid:
         specifier: ^1.56.0
-        version: 1.75.0(solid-js@1.9.19)
+        version: 1.75.0(solid-js@1.9.20)
       monaco-editor:
         specifier: 0.56.0
         version: 0.56.0
@@ -97,11 +97,11 @@ importers:
         specifier: ^3.5.0
         version: 3.5.0
       solid-js:
-        specifier: ^1.9.17
-        version: 1.9.19
+        specifier: ^1.9.20
+        version: 1.9.20
       solid-motionone:
         specifier: ^1.0.4
-        version: 1.0.4(solid-js@1.9.19)
+        version: 1.0.4(solid-js@1.9.20)
       spdx-license-list:
         specifier: ^6.11.0
         version: 6.11.0
@@ -1439,6 +1439,9 @@ packages:
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
   date-fns@4.4.0:
     resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
 
@@ -2555,8 +2558,8 @@ packages:
   solid-js@1.6.16:
     resolution: {integrity: sha512-Ng4CahvLlpGA3BXIMiiMdwhI8WpObZ8gXqm97GCKR4+MpnODs6Pdpco+tmVCY/4ZDFaEKDxz7WRLAAdoXdlY7w==}
 
-  solid-js@1.9.19:
-    resolution: {integrity: sha512-NIrV/6o1FtmrA9iuAAYvnQJZaHrGcaH3LKSVj4kCiZfwqjCtJNDgIgR9XcqYl6KR/Lb3oRx1HrlyswPWR8SRvw==}
+  solid-js@1.9.20:
+    resolution: {integrity: sha512-7zEbPxRU5/hHX8O/rYtQ34p/wq44w09gv0u4+myOW5Ode8unKhoG5FbcGlqRXKqqDuDW9yOJ1OXoHgUUl/1f3Q==}
 
   solid-motionone@1.0.4:
     resolution: {integrity: sha512-aqEjgecoO9raDFznu/dEci7ORSmA26Kjj9J4Cn1Gyr0GZuOVdvsNxdxClTL9J40Aq/uYFx4GLwC8n70fMLHiuA==}
@@ -2775,8 +2778,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.21.1:
-    resolution: {integrity: sha512-+0NTnW77fFN/DjQi6k/Sq/Yvk4Sgajw7urW8V+asjXnRgDs9gyGkdb7EzgfhA4goXsRIZKE28fzIXBHEzhuiWw==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3512,7 +3515,7 @@ snapshots:
       tslib: 2.8.1
       webcrypto-core: 1.9.2
 
-  '@rolldown-plugin/solid@0.1.0(csstype@3.2.3)(rolldown@1.2.13)(seroval@1.6.12)(solid-js@1.9.19)':
+  '@rolldown-plugin/solid@0.1.0(csstype@3.2.3)(rolldown@1.2.13)(seroval@1.6.12)(solid-js@1.9.20)':
     dependencies:
       '@babel/core': 8.0.1
       '@babel/helper-module-imports': 8.0.0
@@ -3526,7 +3529,7 @@ snapshots:
       parse5: 8.0.1
       rolldown: 1.2.13
       seroval: 1.6.12
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   '@rolldown/binding-android-arm-eabi@1.2.13':
     optional: true
@@ -3620,23 +3623,23 @@ snapshots:
 
   '@sindresorhus/is@4.6.0': {}
 
-  '@solid-primitives/props@3.2.4(solid-js@1.9.19)':
+  '@solid-primitives/props@3.2.4(solid-js@1.9.20)':
     dependencies:
-      '@solid-primitives/utils': 6.4.1(solid-js@1.9.19)
-      solid-js: 1.9.19
+      '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
+      solid-js: 1.9.20
 
-  '@solid-primitives/refs@1.1.4(solid-js@1.9.19)':
+  '@solid-primitives/refs@1.1.4(solid-js@1.9.20)':
     dependencies:
-      '@solid-primitives/utils': 6.4.1(solid-js@1.9.19)
-      solid-js: 1.9.19
+      '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
+      solid-js: 1.9.20
 
-  '@solid-primitives/transition-group@1.1.2(solid-js@1.9.19)':
+  '@solid-primitives/transition-group@1.1.2(solid-js@1.9.20)':
     dependencies:
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
-  '@solid-primitives/utils@6.4.1(solid-js@1.9.19)':
+  '@solid-primitives/utils@6.4.1(solid-js@1.9.20)':
     dependencies:
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   '@szmarczak/http-timer@4.0.6':
     dependencies:
@@ -3782,7 +3785,7 @@ snapshots:
       resolve: 1.22.12
       rolldown: 1.0.0-beta.1
       sass: 1.101.6
-      ws: 8.21.1
+      ws: 8.23.0
     transitivePeerDependencies:
       - '@babel/runtime'
       - bufferutil
@@ -3795,9 +3798,9 @@ snapshots:
       solid-js: 1.6.16
       spitroast: 2.1.4
 
-  '@uwu/shelter-ui@0.0.6(solid-js@1.9.19)':
+  '@uwu/shelter-ui@0.0.6(solid-js@1.9.20)':
     dependencies:
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   '@vencord/venmic@7.1.0':
     dependencies:
@@ -3963,7 +3966,7 @@ snapshots:
   arrpc@file:vendor/arrpc:
     dependencies:
       koffi: 2.16.3
-      ws: 8.21.1
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -4004,12 +4007,12 @@ snapshots:
       html-entities: 2.3.3
       parse5: 7.3.0
 
-  babel-preset-solid@1.9.19(@babel/core@8.0.1)(solid-js@1.9.19):
+  babel-preset-solid@1.9.19(@babel/core@8.0.1)(solid-js@1.9.20):
     dependencies:
       '@babel/core': 8.0.1
       babel-plugin-jsx-dom-expressions: 0.40.14(@babel/core@8.0.1)
     optionalDependencies:
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   balanced-match@1.0.2: {}
 
@@ -4208,6 +4211,8 @@ snapshots:
       which: 2.0.2
 
   csstype@3.2.3: {}
+
+  csstype@3.2.4: {}
 
   date-fns@4.4.0: {}
 
@@ -4912,9 +4917,9 @@ snapshots:
     dependencies:
       yallist: 4.0.0
 
-  lucide-solid@1.75.0(solid-js@1.9.19):
+  lucide-solid@1.75.0(solid-js@1.9.20):
     dependencies:
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   magic-string@0.30.21:
     dependencies:
@@ -5382,21 +5387,21 @@ snapshots:
     dependencies:
       csstype: 3.2.3
 
-  solid-js@1.9.19:
+  solid-js@1.9.20:
     dependencies:
-      csstype: 3.2.3
+      csstype: 3.2.4
       seroval: 1.6.12
       seroval-plugins: 1.6.12(seroval@1.6.12)
 
-  solid-motionone@1.0.4(solid-js@1.9.19):
+  solid-motionone@1.0.4(solid-js@1.9.20):
     dependencies:
       '@motionone/dom': 10.18.0
       '@motionone/utils': 10.18.0
-      '@solid-primitives/props': 3.2.4(solid-js@1.9.19)
-      '@solid-primitives/refs': 1.1.4(solid-js@1.9.19)
-      '@solid-primitives/transition-group': 1.1.2(solid-js@1.9.19)
+      '@solid-primitives/props': 3.2.4(solid-js@1.9.20)
+      '@solid-primitives/refs': 1.1.4(solid-js@1.9.20)
+      '@solid-primitives/transition-group': 1.1.2(solid-js@1.9.20)
       csstype: 3.2.3
-      solid-js: 1.9.19
+      solid-js: 1.9.20
 
   sort-keys-length@1.0.1:
     dependencies:
@@ -5634,7 +5639,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.21.1: {}
+  ws@8.23.0: {}
 
   xml-formatter@3.7.0:
     dependencies:
